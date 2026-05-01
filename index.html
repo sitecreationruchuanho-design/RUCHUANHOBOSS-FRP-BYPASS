@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Applications Samsung Premium</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Orbitron',sans-serif;
+        }
+
+        body{
+            background:
+                linear-gradient(rgba(0,255,100,0.07) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0,255,100,0.07) 1px, transparent 1px),
+                radial-gradient(circle at top, #031b0a, #000);
+            background-size:40px 40px,40px 40px,cover;
+            color:#fff;
+            overflow-x:hidden;
+        }
+
+        .container{
+            max-width:1000px;
+            margin:auto;
+            padding:20px;
+        }
+
+        .hero{
+            text-align:center;
+            padding:50px 10px;
+        }
+
+        .hero h1{
+            font-size:4rem;
+            line-height:1.1;
+            color:#00ff88;
+            text-shadow:0 0 25px #00ff88;
+            margin-bottom:20px;
+        }
+
+        .hero p{
+            font-size:1.3rem;
+            color:#d0d0d0;
+        }
+
+        .brand{
+            margin-top:35px;
+            display:inline-block;
+            padding:18px 35px;
+            border:2px solid #00ff88;
+            border-radius:20px;
+            color:#00ff88;
+            font-size:1.2rem;
+            font-weight:900;
+            letter-spacing:4px;
+            box-shadow:0 0 25px rgba(0,255,136,.4);
+            text-shadow:0 0 15px #00ff88;
+        }
+
+        .section-title{
+            margin:50px 0 30px;
+            font-size:2.3rem;
+            color:#00ff88;
+            text-shadow:0 0 20px #00ff88;
+            border-left:8px solid #00ff88;
+            padding-left:20px;
+        }
+
+        .apps-grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+            gap:30px;
+        }
+
+        .app-card{
+            background:rgba(0,40,15,0.75);
+            border:2px solid rgba(0,255,136,.25);
+            border-radius:30px;
+            padding:35px;
+            text-align:center;
+            box-shadow:0 0 35px rgba(0,255,136,.15);
+            transition:.4s;
+        }
+
+        .app-card:hover{
+            transform:translateY(-12px) scale(1.02);
+            box-shadow:0 0 45px rgba(0,255,136,.45);
+        }
+
+        .app-card img{
+            width:120px;
+            height:120px;
+            object-fit:contain;
+            background:#fff;
+            border-radius:30px;
+            padding:15px;
+            margin-bottom:25px;
+        }
+
+        .app-card h3{
+            font-size:2rem;
+            margin-bottom:15px;
+            text-shadow:0 0 12px #fff;
+        }
+
+        .app-card p{
+            color:#d5d5d5;
+            margin-bottom:30px;
+            line-height:1.6;
+        }
+
+        .btn{
+            display:inline-block;
+            padding:16px 45px;
+            background:#00ff88;
+            color:#000;
+            text-decoration:none;
+            font-weight:900;
+            border-radius:18px;
+            transition:.3s;
+            box-shadow:0 0 20px rgba(0,255,136,.5);
+        }
+
+        .btn:hover{
+            background:#fff;
+            transform:scale(1.05);
+        }
+
+        footer{
+            margin-top:80px;
+            text-align:center;
+            padding:50px 20px;
+        }
+
+        .footer-brand{
+            display:inline-block;
+            padding:18px 40px;
+            border:2px solid #00ff88;
+            border-radius:20px;
+            color:#00ff88;
+            font-size:1.4rem;
+            font-weight:900;
+            letter-spacing:5px;
+            box-shadow:
+                0 0 25px rgba(0,255,136,.6),
+                inset 0 0 20px rgba(0,255,136,.15);
+            text-shadow:0 0 15px #00ff88;
+        }
+
+        .copyright{
+            margin-top:25px;
+            color:#888;
+            font-size:1rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <section class="hero">
+        <h1>APPLICATIONS<br>SAMSUNG PREMIUM</h1>
+        <p>Samsung • Android • AddROM Premium</p>
+        <div class="brand">RUCHUANHO GAMING ZONE</div>
+    </section>
+
+    <h2 class="section-title">Applications Rapides</h2>
+
+    <div class="apps-grid">
+
+        <div class="app-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/882/882726.png">
+            <h3>Galaxy Store</h3>
+            <p>Accès direct à la boutique officielle Samsung.</p>
+            <a href="https://galaxystore.samsung.com/" target="_blank" class="btn">Ouvrir</a>
+        </div>
+
+        <div class="app-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/300/300221.png">
+            <h3>Recherche Google</h3>
+            <p>Lancer instantanément Google Search.</p>
+            <a href="https://www.google.com/" target="_blank" class="btn">Ouvrir</a>
+        </div>
+
+        <div class="app-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/3524/3524659.png">
+            <h3>Paramètres</h3>
+            <p>Ouvrir les paramètres Samsung.</p>
+            <a href="intent://com.android.settings#Intent;scheme=android-app;end" class="btn">Ouvrir</a>
+        </div>
+
+        <div class="app-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/482/482631.png">
+            <h3>Scanner QR</h3>
+            <p>Scanner rapidement un code QR.</p>
+            <a href="intent://com.google.zxing.client.android#Intent;scheme=android-app;end" class="btn">Ouvrir</a>
+        </div>
+
+        <div class="app-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/3064/3064155.png">
+            <h3>YouTube</h3>
+            <p>Accès rapide à YouTube.</p>
+            <a href="intent://com.google.android.youtube#Intent;scheme=android-app;end" class="btn">Ouvrir</a>
+        </div>
+
+        <div class="app-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/300/300218.png">
+            <h3>Google Chrome</h3>
+            <p>Ouvrir Google Chrome.</p>
+            <a href="intent://com.android.chrome#Intent;scheme=android-app;end" class="btn">Ouvrir</a>
+        </div>
+
+    </div>
+
+    <footer>
+        <div class="footer-brand">RUCHUANHO GAMING ZONE</div>
+        <p class="copyright">
+            © 2026 Samsung FRP Tool Hub - AddROM Premium
+        </p>
+    </footer>
+
+</div>
+
+</body>
+</html>
